@@ -1,4 +1,8 @@
-User-agent: *
+User-agent: facebookexternalhit
 Allow: /
-Disallow: /catalogo-staging.html
-Sitemap: https://catalogo.quantum-imports.com/sitemap.xml
+
+User-agent: Facebot
+Allow: /
+
+User-agent: *
+Disallow: /
