@@ -4,5 +4,11 @@ Allow: /
 User-agent: Facebot
 Allow: /
 
+# 14-dic-2026: abierto para que Brave y otros buscadores vuelvan a leer las
+# paginas y vean su "noindex". Cuando Brave ya no muestre el catalogo, regresar a Disallow: /
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /meta-feed.csv
+Disallow: /meta-feed-tienda.csv
+Disallow: /cps/
+Disallow: /fichas/
